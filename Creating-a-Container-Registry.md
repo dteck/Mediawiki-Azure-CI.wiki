@@ -28,4 +28,8 @@ These can be found in the Settings -> Access Keys menu. <br>
 You will use these to log into your repository from Docker.
 <img src="https://github.com/dteck/Mediawiki-Azure-CI/blob/main/github_wiki_images/CR_keys.png?raw=true" width="1032" height="462">
 
-[[]]
+<br>
+<br>
+
+# Next Steps
+[[Installing Docker Desktop, Building and Uploading the Custom Image]]
