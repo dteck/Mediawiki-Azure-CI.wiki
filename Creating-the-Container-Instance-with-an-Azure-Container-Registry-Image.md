@@ -1,4 +1,3 @@
-# Creating the Container Instance with an Azure Container Registry Image
 We now have our custom image in our registry, we have our files hares set up, and we have our database ready to use. Its now time to set up the container instance that will run our frontend user interface and connect to all of the services we created. <br>
 An ARM deployment template is made available to simplify the process [Container Instance ARM Template - Azure Registry](https://github.com/dteck/Mediawiki-Azure-CI/blob/main/ARM%20Deployment%20Scripts/Container-Instance-Registry.json) <br>
 For a walkthrough on how to use deployment template see this page: [[Using Deployment Templates]] <br><br>
