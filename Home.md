@@ -8,6 +8,25 @@ There are two ways to set up the wiki.
 * The first uses a Container Registry inside of Azure. This will hold the modified container image and when the Container instance is created it will pull the image from your repository. This method is recommended as it allows you to maintain control of the image and does not rely on a secondary service.
 * The second is to pull the image from DockerHub. Using this method means you will not need to set up a container registry or build the modified docker image yourself. 
 
+Both share many of the same steps and the main difference is that both will have slightly different requirements for creating the container instance. The image blow shows a flowchart of the installation process. <br>
+
+<img src="https://github.com/dteck/Mediawiki-Azure-CI/blob/main/github_wiki_images/SetupProcess.png?raw=true" width="261" height="601">
+
+## Deploying From a Container Registry in Azure
+[[Creating a Container Registry]] <br>
+[[Installing Docker Desktop, Building and Uploading the Custom Image]] <br>
+[[Creating the File Shares]] <br>
+[[Creating the MySQL Server]] <br>
+[[Creating the Container Instance with an Azure Container Registry Image]] <br>
+[[Setting up the Wiki]] <br>
+<br>
+
+## Deploying From an Image on DockerHub
+[[Creating the File Shares]] <br>
+[[Creating the MySQL Server]] <br>
+[[Creating the Container Instance with an Image on DockerHub]] <br>
+[[Setting up the Wiki]]
+
 ## Installation Instructions
 **[[Deploying From a Container Registry in Azure]]** <br>
 **[[Deploying From an Image on DockerHub]]**
