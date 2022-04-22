@@ -19,7 +19,10 @@ System Diagram: [Container Registry Based Deployment](https://github.com/dteck/M
 * [[Creating the File Shares]] <br>
 * [[Creating the MySQL Server]] <br>
 * [[Creating the Container Instance with an Azure Container Registry Image]] <br>
-* [[Setting up the Wiki]] <br>
+* [[Putting the Container into Setup Mode]] <br>
+* [[Configure the Wiki]] <br>
+* [[Modify and Upload the LocalSettings.php]] <br>
+* [[Restarting the Container Instance]] <br>
 
 ## Deploying From an Image on DockerHub
 System Diagram: [Dockerhub Based Deployment](https://raw.githubusercontent.com/dteck/Mediawiki-Azure-CI/main/wiki_Docker_hub.png) <br>
