@@ -13,20 +13,17 @@ Both share many of the same steps and the main difference is that both will have
 <img src="https://github.com/dteck/Mediawiki-Azure-CI/blob/main/github_wiki_images/SetupProcess.png?raw=true" width="261" height="601">
 
 ## Deploying From a Container Registry in Azure
-[[Creating a Container Registry]] <br>
-[[Installing Docker Desktop, Building and Uploading the Custom Image]] <br>
-[[Creating the File Shares]] <br>
-[[Creating the MySQL Server]] <br>
-[[Creating the Container Instance with an Azure Container Registry Image]] <br>
-[[Setting up the Wiki]] <br>
-<br>
+System Diagram: [Container Registry Based Deployment](https://github.com/dteck/Mediawiki-Azure-CI/blob/main/Wiki_Container_Registry.png?raw=true) <br>
+* [[Creating a Container Registry]] <br>
+* [[Installing Docker Desktop, Building and Uploading the Custom Image]] <br>
+* [[Creating the File Shares]] <br>
+* [[Creating the MySQL Server]] <br>
+* [[Creating the Container Instance with an Azure Container Registry Image]] <br>
+* [[Setting up the Wiki]] <br>
 
 ## Deploying From an Image on DockerHub
-[[Creating the File Shares]] <br>
-[[Creating the MySQL Server]] <br>
-[[Creating the Container Instance with an Image on DockerHub]] <br>
-[[Setting up the Wiki]]
-
-## Installation Instructions
-**[[Deploying From a Container Registry in Azure]]** <br>
-**[[Deploying From an Image on DockerHub]]**
+System Diagram: [Dockerhub Based Deployment](https://raw.githubusercontent.com/dteck/Mediawiki-Azure-CI/main/wiki_Docker_hub.png) <br>
+* [[Creating the File Shares]] <br>
+* [[Creating the MySQL Server]] <br>
+* [[Creating the Container Instance with an Image on DockerHub]] <br>
+* [[Setting up the Wiki]]
