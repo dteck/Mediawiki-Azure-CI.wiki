@@ -29,4 +29,7 @@ System Diagram: [Dockerhub Based Deployment](https://raw.githubusercontent.com/d
 * [[Creating the File Shares]] <br>
 * [[Creating the MySQL Server]] <br>
 * [[Creating the Container Instance with an Image on DockerHub]] <br>
-* [[Setting up the Wiki]]
+* [[Putting the Container into Setup Mode]] <br>
+* [[Configure the Wiki]] <br>
+* [[Modify and Upload the LocalSettings.php]] <br>
+* [[Restarting the Container Instance]] <br>
