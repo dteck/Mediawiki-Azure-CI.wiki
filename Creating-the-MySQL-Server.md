@@ -48,4 +48,4 @@ This is necessary because media wiki does not inherently support making secure c
 
 # Next Steps
 [[Creating the Container Instance with an Azure Container Registry Image]] <br>
-or [[Creating the Container Instance with a DockerHub Image]]
+or [[Creating the Container Instance with an Image on DockerHub]]
