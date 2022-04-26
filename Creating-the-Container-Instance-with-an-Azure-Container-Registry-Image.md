@@ -65,4 +65,4 @@ There are four values that are stored as environmental Variables in the Containe
 By adding these values as environmental variables we can have the system know the values without storing them in the image or the configuration file. This allows us to reuse the image and configurations for multiple wikis. While also sanitizing the image and configuration files so that if they leak then no secrets are lost. Additionally the DBUSER and DBPASS are stored as "SecureValues" meaning they will not be displayed in the azure portal information pages about the Container Instance. The Azure administrator will have to go to the database resource to access those details.
 
 # Next Steps
-[[Setting up the Wiki]]
+[[Configure the Wiki]]
