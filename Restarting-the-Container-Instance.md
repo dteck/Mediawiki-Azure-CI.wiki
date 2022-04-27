@@ -15,4 +15,12 @@ Once you sign in with the wiki adminstrator account you created you will be take
 
 # Congratulations 
 You now have a wiki that you can use to share information that is hosted entirely in Azure. <br>
+
+# Additional Resources
+[MediaWiki Manual](https://www.mediawiki.org/wiki/Manual:Contents) <br>
+[MediaWiki FAQ](https://www.mediawiki.org/wiki/Manual:FAQ) <br>
+[MediaWiki Help](https://www.mediawiki.org/wiki/Help:Contents) <br>
+<br>
+
+
 [[Home]]
