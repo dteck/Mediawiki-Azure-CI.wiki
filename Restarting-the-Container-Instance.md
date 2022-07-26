@@ -10,7 +10,7 @@ After a few minutes we should be able to go to the URL for the container and be 
 <img src="https://github.com/dteck/Mediawiki-Azure-CI/blob/main/github_wiki_images/new_wiki1.png?raw=true" width="321" height="296">
 <br>
 <br>
-Once you sign in with the wiki adminstrator account you created you will be taken to the home page where you can begin to edit your new wiki. <br>
+Once you sign in with the wiki administrator account you created you will be taken to the home page where you can begin to edit your new wiki. <br>
 <img src="https://github.com/dteck/Mediawiki-Azure-CI/blob/main/github_wiki_images/new_wiki2.png?raw=true" width="414" height="311">
 
 # Congratulations 
